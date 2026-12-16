@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>AT UI - Web Components Kit</title>
+
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 1000px;
+        margin: 60px auto;
+        padding: 0 24px;
+        color: #172554;
+      }
+
+      .components {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .custom-button {
+        --at-primary: #15803d;
+        --at-primary-hover: #166534;
+        --at-radius: 24px;
+      }
+
+      .external-button::part(button) {
+        border-radius: 0;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>AT UI</h1>
+
+    <p>A framework-agnostic Web Components library.</p>
+
+    <h2>Button component</h2>
+
+    <div class="components">
+      <at-button> Primary Button </at-button>
+
+      <at-button variant="outline"> Outline Button </at-button>
+
+      <at-button>
+        <span slot="icon">+</span>
+        Add Product
+      </at-button>
+
+      <at-button class="custom-button"> Custom Theme </at-button>
+
+      <at-button class="external-button"> External Style </at-button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
